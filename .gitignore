@@ -1,0 +1,29 @@
+# System files
+.DS_Store
+Thumbs.db
+._*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# Build output
+dist/
+build/
+
+# Safari / Xcode (if converted to an app)
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+*.hmap
+*.ipa
+*.xg
+xcuserdata/
